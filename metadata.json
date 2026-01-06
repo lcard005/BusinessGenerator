@@ -1,0 +1,7 @@
+{
+  "name": "IdeaForge",
+  "description": "AI-powered business idea generator that synthesizes your skills and real-time market data into validated opportunities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
